@@ -18,6 +18,7 @@
     "test:db": "pytest tools/mcp/tests/api_db/test_migrations.py tools/mcp/tests/api_db/test_repositories.py",
     "test:api-db": "pytest tools/mcp/tests/api_db",
     "test:mcp": "npm run mcp:smoke-test",
-    "test:regression": "npm run test:ui && npm run test:api-db && npm run test:mcp"
+    "test:regression": "npm run test:ui && npm run test:api-db && npm run test:mcp",
+    "test:solutions": "pytest tools/lesson_solutions_smoke"
   }
 }

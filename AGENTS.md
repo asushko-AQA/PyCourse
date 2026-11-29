@@ -207,6 +207,10 @@ python starter/game.py
 # Backend lesson metadata sync (from backend/)
 python -m app.sync.index_lessons
 python -m app.sync.index_lessons --check
+
+# CI smoke — compile + run Course 1–2 reference solutions (see tools/lesson_solutions_smoke/EXCLUSIONS.md)
+pip install -r tools/lesson_solutions_smoke/requirements.txt
+pytest tools/lesson_solutions_smoke
 ```
 
 No build step for lesson scripts. For the web frontend, run end-to-end regression tests:

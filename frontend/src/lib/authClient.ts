@@ -5,9 +5,9 @@
  * wrapper covers register/verify/sign-in/sign-out/session bootstrap.
  */
 
-const BACKEND_URL = (
-  process.env.NEXT_PUBLIC_BACKEND_URL ?? "http://localhost:8000"
-).replace(/\/$/, "");
+import { getBackendUrl } from "./backendUrl";
+
+const BACKEND_URL = getBackendUrl();
 
 /** Error codes the backend returns in `detail.code`; mapped to i18n strings. */
 export type AuthErrorCode =

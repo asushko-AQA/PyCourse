@@ -1,8 +1,24 @@
 from functools import lru_cache
+import os
 from pathlib import Path
 
-from pydantic import computed_field
+from pydantic import computed_field, model_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
+
+
+def _public_app_origin() -> str | None:
+    """Infer the browser-facing origin on Grok Build Apps / Vercel."""
+    explicit = os.getenv("FRONTEND_ORIGIN") or os.getenv("CORS_ORIGINS")
+    if explicit and explicit.strip() not in ("", "http://localhost:3000"):
+        return explicit.split(",")[0].strip()
+    host = (
+        os.getenv("VITE_PUBLIC_HOSTNAME")
+        or os.getenv("PUBLIC_HOSTNAME")
+        or os.getenv("VERCEL_URL")
+    )
+    if host:
+        return f"https://{host.removeprefix('https://').removeprefix('http://')}"
+    return None
 
 
 class Settings(BaseSettings):
@@ -44,6 +60,21 @@ class Settings(BaseSettings):
     signin_rate_limit_window_seconds: int = 60
     # False for local HTTP dev; set true in production (HTTPS).
     session_cookie_secure: bool = False
+
+    @model_validator(mode="after")
+    def apply_hosting_defaults(self) -> "Settings":
+        origin = _public_app_origin()
+        if origin and self.frontend_origin == "http://localhost:3000" and self.cors_origins is None:
+            self.frontend_origin = origin
+        if os.getenv("VERCEL") == "1" and os.getenv("SESSION_COOKIE_SECURE") is None:
+            self.session_cookie_secure = True
+        if (
+            origin
+            and self.verify_url_template
+            == "http://localhost:3000/en/auth/verify?token={token}"
+        ):
+            self.verify_url_template = f"{origin.rstrip('/')}/en/auth/verify?token={{token}}"
+        return self
 
     @computed_field  # type: ignore[prop-decorator]
     @property

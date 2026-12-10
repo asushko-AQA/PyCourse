@@ -5,9 +5,9 @@
  * wrapper covers fetch/upsert/merge.
  */
 
-const BACKEND_URL = (
-  process.env.NEXT_PUBLIC_BACKEND_URL ?? "http://localhost:8000"
-).replace(/\/$/, "");
+import { getBackendUrl } from "./backendUrl";
+
+const BACKEND_URL = getBackendUrl();
 
 export type ProgressErrorCode =
   | "generic"

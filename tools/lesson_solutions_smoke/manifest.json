@@ -1,0 +1,220 @@
+{
+  "courses": ["course-1-python-basics", "course-2-web-apps"],
+  "compile_only": [
+    {
+      "path": "course-1-python-basics/block-5-creative-turtle/lesson-5-1-turtle-basics/solution/shapes.py",
+      "reason": "turtle GUI blocks on turtle.done()"
+    },
+    {
+      "path": "course-1-python-basics/block-5-creative-turtle/lesson-5-2-loops-and-color/solution/star.py",
+      "reason": "turtle GUI blocks on turtle.done()"
+    },
+    {
+      "path": "course-1-python-basics/block-5-creative-turtle/lesson-5-3-functions-and-turtle/solution/gallery.py",
+      "reason": "turtle GUI blocks on turtle.done()"
+    },
+    {
+      "path": "course-1-python-basics/block-5-creative-turtle/lesson-5-3-functions-and-turtle/solution/snowflake.py",
+      "reason": "turtle GUI blocks on turtle.done()"
+    }
+  ],
+  "subprocess_runs": [
+    {
+      "path": "course-1-python-basics/block-1-meeting-your-computer/lesson-1-1-installing-python/solution/hello.py",
+      "stdin": "",
+      "stdout_contains": ["Hello, World!"]
+    },
+    {
+      "path": "course-1-python-basics/block-1-meeting-your-computer/lesson-1-1-installing-python/solution/my_intro.py",
+      "stdin": "",
+      "stdout_contains": ["Hello, World!"]
+    },
+    {
+      "path": "course-1-python-basics/block-1-meeting-your-computer/lesson-1-2-using-the-terminal/solution/treasure.py",
+      "stdin": "",
+      "stdout_contains": ["Treasure"]
+    },
+    {
+      "path": "course-1-python-basics/block-1-meeting-your-computer/lesson-1-3-running-your-first-script/solution/hello.py",
+      "stdin": "",
+      "stdout_contains": ["Hello"]
+    },
+    {
+      "path": "course-1-python-basics/block-1-meeting-your-computer/lesson-1-3-running-your-first-script/solution/launch.py",
+      "stdin": "",
+      "stdout_contains": ["Ready for launch"]
+    },
+    {
+      "path": "course-1-python-basics/block-1-meeting-your-computer/lesson-1-4-reading-error-messages/solution/bug_missing_paren.py",
+      "stdin": "",
+      "stdout_contains": ["missing something"]
+    },
+    {
+      "path": "course-1-python-basics/block-1-meeting-your-computer/lesson-1-4-reading-error-messages/solution/bug_missing_quote.py",
+      "stdin": "",
+      "stdout_contains": ["Hello, Detective"]
+    },
+    {
+      "path": "course-1-python-basics/block-1-meeting-your-computer/lesson-1-4-reading-error-messages/solution/right_name.py",
+      "stdin": "",
+      "stdout_contains": ["You found the right file"]
+    },
+    {
+      "path": "course-1-python-basics/block-1-meeting-your-computer/lesson-1-5-mission-control-badge/solution/badge.py",
+      "stdin": "",
+      "stdout_contains": ["MISSION CONTROL BADGE"]
+    },
+    {
+      "path": "course-1-python-basics/block-2-talking-to-python/lesson-2-1-variables/solution/character_sheet.py",
+      "stdin": "",
+      "stdout_contains": ["CHARACTER SHEET"]
+    },
+    {
+      "path": "course-1-python-basics/block-2-talking-to-python/lesson-2-2-f-strings-and-input/solution/greeting.py",
+      "stdin": "Alex\n12\nblue\n",
+      "stdout_contains": ["Hello, Alex!", "Data Lab apprentice"]
+    },
+    {
+      "path": "course-1-python-basics/block-2-talking-to-python/lesson-2-3-math-operators/solution/calculator.py",
+      "stdin": "10\n5\n",
+      "stdout_contains": ["15"]
+    },
+    {
+      "path": "course-1-python-basics/block-2-talking-to-python/lesson-2-4-strings-in-action/solution/madlibs.py",
+      "stdin": "Zara\nGiggle Beast\nMars\nflying\n",
+      "stdout_contains": ["STORY FACTORY"]
+    },
+    {
+      "path": "course-1-python-basics/block-2-talking-to-python/lesson-2-5-creator-data-pack/solution/creator_pack.py",
+      "stdin": "Alex\nMinecraft\n12\n",
+      "stdout_contains": ["CREATOR DATA PACK", "Block 2 complete"]
+    },
+    {
+      "path": "course-1-python-basics/block-3-making-choices/lesson-3-1-booleans/solution/true_false_quiz.py",
+      "stdin": "",
+      "stdout_contains": ["TRUE OR FALSE"]
+    },
+    {
+      "path": "course-1-python-basics/block-3-making-choices/lesson-3-2-if-elif-else/solution/choose_path.py",
+      "stdin": "left\n",
+      "stdout_contains": ["glowing crystal"]
+    },
+    {
+      "path": "course-1-python-basics/block-3-making-choices/lesson-3-3-for-and-while-loops/solution/countdown.py",
+      "stdin": "",
+      "stdout_contains": ["COUNTDOWN", "Blastoff"]
+    },
+    {
+      "path": "course-1-python-basics/block-3-making-choices/lesson-3-3-for-and-while-loops/solution/times_table.py",
+      "stdin": "",
+      "stdout_contains": ["TIMES TABLE"]
+    },
+    {
+      "path": "course-1-python-basics/block-3-making-choices/lesson-3-4-loop-patterns/solution/ascii_pattern.py",
+      "stdin": "",
+      "stdout_contains": ["ASCII"]
+    },
+    {
+      "path": "course-1-python-basics/block-3-making-choices/lesson-3-4-loop-patterns/solution/gate_quest.py",
+      "stdin": "1\n2\n3\n4\n5\n",
+      "stdout_contains": ["QUEST GATE", "Thanks for playing"]
+    },
+    {
+      "path": "course-1-python-basics/block-4-organizing-code/lesson-4-1-functions/solution/helpers.py",
+      "stdin": "yes\n",
+      "stdout_contains": ["Adventure Workshop", "You answered: yes"]
+    },
+    {
+      "path": "course-1-python-basics/block-4-organizing-code/lesson-4-2-lists/solution/inventory.py",
+      "stdin": "",
+      "stdout_contains": ["INVENTORY"]
+    },
+    {
+      "path": "course-1-python-basics/block-4-organizing-code/lesson-4-3-dictionaries/solution/character_stats.py",
+      "stdin": "",
+      "stdout_contains": ["CHARACTER STATS"]
+    },
+    {
+      "path": "course-1-python-basics/block-4-organizing-code/lesson-4-4-text-adventure-capstone/solution/game.py",
+      "stdin": "north\ntake\nsouth\neast\nopen\n",
+      "stdout_contains": ["ADVENTURE WORKSHOP", "You win"]
+    },
+    {
+      "path": "course-2-web-apps/block-0-environment-setup/lesson-0-1-virtual-environments/solution/check_setup.py",
+      "stdin": "",
+      "stdout_contains": ["venv ready"]
+    },
+    {
+      "path": "course-2-web-apps/block-0-environment-setup/lesson-0-2-how-the-web-works/solution/web_quiz.py",
+      "stdin": "browser\nserver\nurl\n",
+      "stdout_contains": ["Web Workshop Quiz", "Score: 3/3"]
+    },
+    {
+      "path": "course-2-web-apps/block-1-web-basics-flask/lesson-1-1-installing-flask/solution/check_flask.py",
+      "stdin": "",
+      "stdout_contains": ["Flask import OK"]
+    }
+  ],
+  "flask_runs": [
+    {
+      "path": "course-2-web-apps/block-1-web-basics-flask/lesson-1-2-first-web-page/solution/app.py",
+      "checks": [
+        {"method": "GET", "path": "/", "status": 200, "body_contains": ["Hello, Web World"]}
+      ]
+    },
+    {
+      "path": "course-2-web-apps/block-1-web-basics-flask/lesson-1-3-dynamic-routes/solution/app.py",
+      "checks": [
+        {
+          "method": "GET",
+          "path": "/hello/Ada",
+          "status": 200,
+          "body_contains": ["Hello, Ada"]
+        }
+      ]
+    },
+    {
+      "path": "course-2-web-apps/block-1-web-basics-flask/lesson-1-4-multiple-routes/solution/app.py",
+      "checks": [
+        {"method": "GET", "path": "/add/3/5", "status": 200, "body_contains": ["3 + 5 = 8"]}
+      ]
+    },
+    {
+      "path": "course-2-web-apps/block-2-making-it-beautiful-interactive/lesson-2-1-html-templates/solution/app.py",
+      "checks": [{"method": "GET", "path": "/", "status": 200}]
+    },
+    {
+      "path": "course-2-web-apps/block-2-making-it-beautiful-interactive/lesson-2-2-html-forms/solution/app.py",
+      "checks": [
+        {"method": "GET", "path": "/", "status": 200},
+        {
+          "method": "GET",
+          "path": "/greet?name=Alex",
+          "status": 200,
+          "body_contains": ["Hello, Alex"]
+        }
+      ]
+    },
+    {
+      "path": "course-2-web-apps/block-2-making-it-beautiful-interactive/lesson-2-3-madlibs-capstone/solution/app.py",
+      "checks": [{"method": "GET", "path": "/", "status": 200}]
+    },
+    {
+      "path": "course-2-web-apps/block-2-making-it-beautiful-interactive/lesson-2-4-static-files-css/solution/app.py",
+      "checks": [{"method": "GET", "path": "/", "status": 200}]
+    },
+    {
+      "path": "course-2-web-apps/block-2-making-it-beautiful-interactive/lesson-2-5-flash-and-validation/solution/app.py",
+      "checks": [
+        {"method": "GET", "path": "/", "status": 200},
+        {
+          "method": "POST",
+          "path": "/",
+          "status": 200,
+          "form": {"a": "2", "b": "3"},
+          "body_contains": ["5"]
+        }
+      ]
+    }
+  ]
+}

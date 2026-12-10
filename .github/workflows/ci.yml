@@ -49,6 +49,26 @@ jobs:
       - name: Build
         run: npm run build
 
+  lesson-solutions:
+    name: lesson-solutions
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Setup Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: tools/lesson_solutions_smoke/requirements.txt
+
+      - name: Install smoke test dependencies
+        run: pip install -r tools/lesson_solutions_smoke/requirements.txt
+
+      - name: Smoke-test reference solutions (Course 1–2)
+        run: pytest tools/lesson_solutions_smoke -v
+
   backend:
     name: backend
     runs-on: ubuntu-latest

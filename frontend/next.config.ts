@@ -6,6 +6,8 @@ const repoRoot = path.join(__dirname, "..");
 const nextConfig: NextConfig = {
   // Required for the production Docker image (frontend/Dockerfile).
   output: "standalone",
+  // Grok Build Apps blocks publishing when browser source maps ship.
+  productionBrowserSourceMaps: false,
   // Course markdown lives beside frontend/. Trace from the repo root so the
   // standalone image still nests as standalone/frontend and can read those
   // files. turbopack.root must be that same directory: Next warns when the

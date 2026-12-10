@@ -5,6 +5,9 @@ SQLite. Deploy each service from this monorepo using its Dockerfile. The fronten
 calls the backend over HTTPS; the backend stores user data in a persistent SQLite
 file on a mounted volume.
 
+For **Grok Build Apps** (`*.grok.me`) trial hosting, see [DEPLOY-GROK-APPS.md](DEPLOY-GROK-APPS.md)
+(uses root `vercel.json` + Postgres; does not replace Railway).
+
 ## Architecture
 
 ```
